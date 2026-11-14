@@ -1,0 +1,12 @@
+# 학습자가 만드는 실습 산출물
+/progress.md
+/team-kit/
+/inbox/
+/drafts/
+/outbox/
+/logs/
+/test-run/
+
+# Python
+__pycache__/
+*.pyc
