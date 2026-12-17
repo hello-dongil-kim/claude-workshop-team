@@ -6,6 +6,7 @@
 /outbox/
 /logs/
 /test-run/
+/acceptance-run/
 
 # Python
 __pycache__/

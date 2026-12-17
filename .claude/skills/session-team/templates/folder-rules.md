@@ -26,7 +26,7 @@
 ## 파일 이름 약속
 
 ```
-(예: 날짜_제목_판.md)
+(예: weekly-actions_YYYY-MM-DD_HHMM.md)
 ```
 
 - 적용하는 곳: (예: `outbox/`로 옮길 때 붙인다. 스킬이 쓰는 `drafts/weekly-actions.md`는 그대로 둔다)

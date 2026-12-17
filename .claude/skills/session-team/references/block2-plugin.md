@@ -39,7 +39,7 @@ team-weekly/                      ← 플러그인 폴더 (이름이 곧 꾸러�
 | 길 | 받는 사람이 하는 일 | 고친 뒤 새 판을 받으려면 | 맞는 팀 |
 | ---- | ---- | ---- | ---- |
 | **폴더(또는 zip)로 건넨다** | 받은 폴더를 지정해 Claude Code를 열거나, 자기 스킬 폴더에 둔다 | 다시 받아서 바꿔 넣는다 | 몇 명, 버전 관리를 안 쓰는 팀 — **이 블록의 기본** |
-| 팀 마켓플레이스 | 목록을 한 번 등록하고 이름으로 설치한다 | 명령 한 줄로 갱신 | 버전 관리 저장소를 쓰는 팀 |
+| 팀 마켓플레이스 | 목록을 한 번 등록하고 이름으로 설치한다 | 명령 한 줄로 갱신 (자동 갱신은 기본으로 꺼져 있다) | 버전 관리 저장소를 쓰는 팀 |
 | (수동 실행형) 공용 폴더 | 스킬 폴더를 자기 작업 폴더에 복사한다 | 다시 복사한다 | 플러그인 설치가 막힌 회사 |
 
 마켓플레이스는 이 블록에서 만들지 않는다. 팀이 저장소를 쓰게 되면 공식 문서의 "Create a marketplace"를 따라간다. 꾸러미 폴더는 그대로 다시 쓴다.
@@ -73,7 +73,7 @@ team-kit/team-weekly/ 폴더에 플러그인을 만들어줘.
 ```
 claude plugin validate ./team-kit/team-weekly
 ```
-- **마지막 줄**이 `✔ Validation passed`인지 본다. 그 위에 아이콘·라이선스 안내가 나올 수 있다. 공개 목록에 올릴 때의 조건이라 지금은 넘어간다
+- **마지막 줄**이 `✔ Validation passed`인지 본다. 그 위에 README·LICENSE·아이콘에 대한 `✘`나 경고가 나올 수 있다. 공개 목록에 올릴 때의 조건이라 지금은 넘어간다
 
 **Step 3: 내가 받는 사람 자리에서**
 - `test-run/inbox/` 폴더를 만들고 `samples/meeting-notes/`의 메모 3건을 복사한다
@@ -85,8 +85,8 @@ claude --plugin-dir ../team-kit/team-weekly
 - `test-run/drafts/weekly-actions.md`와 `test-run/logs/run-log.md`에 `완료` 한 줄이 생겼는지 본다
 
 **Step 4: 팀원 1명이 설치**
-- `team-kit/team-weekly/` 폴더(또는 zip)와 `samples/meeting-notes/`의 메모 3건을 팀원 한 명에게 보낸다. **README만 보고** 해 보라고 한다
-- Step 3의 `../team-kit/team-weekly`는 내 폴더 배치다. 팀원은 자기가 꾸러미를 둔 곳을 적는다. 매번 쓰려면 꾸러미 폴더를 자기 `~/.claude/skills/` 아래에 둔다 (회사 설정으로 막혀 있을 수 있다)
+- `team-kit/team-weekly/` 폴더(또는 zip)와 `samples/meeting-notes/`의 메모 3건을 팀원 한 명에게 보낸다. 보내기 전에 꾸러미 안의 파일 목록을 보고 모르는 파일이 없는지 확인한다. **README만 보고** 해 보라고 한다
+- Step 3의 `../team-kit/team-weekly`는 내 폴더 배치다. 팀원은 자기가 꾸러미를 둔 곳을 적는다. 경로에 빈칸이 있으면 따옴표로 감싼다. `--plugin-dir`은 그 대화에만 불러온다. 매번 쓰려면 꾸러미 폴더를 통째로 자기 `~/.claude/skills/` 아래에 둔다 (회사 설정으로 막혀 있을 수 있다)
 - 팀원이 막힌 곳을 듣고 **README를 고친다.** 말로 풀어 주고 끝내지 않는다
 - 팀원 폴더의 `logs/run-log.md` 마지막 줄을 받아 `team-kit/teammate-run.md`에 붙여 둔다
 - 팀원이 지금 없으면 Step 3까지 하고 `progress.md`에 `B2: 팀원 설치 미완`이라고 적는다. Block 5 인수시험에서 채운다
@@ -96,12 +96,12 @@ claude --plugin-dir ../team-kit/team-weekly
 - `team-kit/team-weekly/` 폴더를 만들고 `team-kit/my-assets/weekly-actions/`를 그 안에 복사한다. README를 (가) Step 1처럼 쓰되, 설치 방법은 "이 `weekly-actions/` 폴더를 자기 작업 폴더의 `.claude/skills/` 아래에 복사한다"로 적는다
 - `test-run/.claude/skills/`와 `test-run/inbox/` 폴더를 만든다. 앞쪽에 `weekly-actions/` 폴더를 복사하고 뒤쪽에 메모 3건을 넣는다
 - Claude Code에서 `test-run/`을 새로 열고 `/weekly-actions`를 실행해 `완료` 기록을 확인한다
-- 회사가 허용한 공용 폴더에 `team-weekly/`와 메모 3건을 올리고 팀원 한 명이 README만 보고 따라 하게 한다. 팀원의 기록 마지막 줄을 `team-kit/teammate-run.md`에 붙여 둔다
+- 회사가 허용한 공용 폴더에 `team-weekly/`와 메모 3건을 올리고 팀원 한 명이 README만 보고 따라 하게 한다. 팀원의 기록 마지막 줄을 `team-kit/teammate-run.md`에 붙여 둔다. 팀원이 지금 없으면 (가)처럼 미완이라고 적는다
 
-> ✅ **이렇게 되면 성공:** `team-kit/team-weekly/`에 꾸러미와 **내가 쓴 README**가 있다. `test-run/logs/run-log.md`에 받는 사람 자리에서 돌린 `완료` 한 줄이 있다. 팀원 1명이 README만 보고 실행한 기록 한 줄이 `team-kit/teammate-run.md`에 있거나, 못 했다면 `progress.md`에 미완이라고 적혀 있다.
+> ✅ **이렇게 되면 성공:** `team-kit/team-weekly/`에 꾸러미와 **내가 쓴 README**가 있다. `test-run/logs/run-log.md`에 받는 사람 자리에서 **이 꾸러미로** 돌린 `완료` 한 줄이 있다. 팀원 1명이 README만 보고 실행한 기록 한 줄이 `team-kit/teammate-run.md`에 있거나, 못 했다면 `progress.md`에 미완이라고 적혀 있다. 복사까지 막힌 회사라면 내 연습 폴더의 `완료` 기록과 `B2: 배포 보류`로 충분하다.
 
 **막힐 때:**
-- `claude` 명령이 없다고 나오면 데스크톱 앱만 설치된 것이다. (나) 경로로 진행하거나, 꾸러미 폴더를 `~/.claude/skills/` 아래에 두고 앱을 다시 연다.
+- `claude` 명령이 없다고 나오면 데스크톱 앱만 설치됐거나, 설치는 됐는데 터미널이 위치를 모르는 것이다(새 터미널에서 `claude --version`으로 확인). (나) 경로로 진행하거나, 꾸러미 폴더를 `~/.claude/skills/` 아래에 두고 앱을 다시 연다.
 - `/team-weekly:weekly-actions`가 안 보이면 `skills/` 폴더가 `.claude-plugin/` **안**에 들어가 있지 않은지 본다. `skills/`는 꾸러미 폴더 바로 아래에 있어야 한다.
 - 명령이나 출력이 여기 적힌 것과 다르면 버전이 다른 것이다. 공식 문서(code.claude.com/docs)의 플러그인 항목에서 현재 이름을 확인한다.
 - 결과가 `test-run/`이 아닌 다른 곳에 생겼다면 Claude Code를 연 폴더가 다른 것이다. 스킬은 **연 폴더**를 기준으로 `inbox/`를 찾는다. README에 그 말을 적는다.

@@ -5,7 +5,7 @@
 > **총 소요:** 약 110분 (6블록) + 선택 1블록 15분
 > **핵심 메타포:** 내 작업대를 **팀 작업장**으로 넓힌다
 
-> **시리즈 위치:** [Lv.1(앱 기초)](https://github.com/hello-dongil-kim/claude-workshop-lv1) → [Lv.2(Claude Code 확장)](https://github.com/hello-dongil-kim/claude-workshop-lv2) → Lv.3(업무 자동화) → **Lv.4(팀으로 넘기기)** ← 이 워크샵
+> **시리즈 위치:** [Lv.1(앱 기초)](https://github.com/hello-dongil-kim/claude-workshop-lv1) → [Lv.2(Claude Code 확장)](https://github.com/hello-dongil-kim/claude-workshop-lv2) → [Lv.3(업무 자동화)](https://github.com/hello-dongil-kim/claude-workshop-automation) → **Lv.4(팀으로 넘기기)** ← 이 워크샵 · 전체 지도는 [로드맵](https://github.com/hello-dongil-kim/claude-workshop)
 > 선택 분기: [Obsidian(두 번째 뇌 I)](https://github.com/hello-dongil-kim/claude-workshop-obsidian) · [Knowledge(두 번째 뇌 II)](https://github.com/hello-dongil-kim/claude-workshop-knowledge)
 
 > **이 세션의 범위:** Lv.3의 연습 자동화(회의 메모 → 주간 액션 정리)를 **넘기는 연습**을 한다. 기준은 "설치됐다"가 아니라 **"내가 없어도 돈다"**다. 마지막 블록은 만든 사람이 아닌 사람이 문서만 보고 돌려 보는 인수시험이다. 내 실제 자동화를 넘기는 일은 같은 양식으로 그다음에 한다.
@@ -68,12 +68,12 @@
 | ---- | -------- |
 | 선행 | Lv.3 이수 (스킬·실행 기록·결정 로그). 없으면 `samples/starter/`로 시작 |
 | Claude Code | 설치 완료. Block 2 기본 경로는 터미널에서 `claude` 명령을 쓸 수 있어야 한다 |
-| 계정 | Claude 유료 구독 (Pro, Max, Team, Enterprise 중 하나) |
+| 계정 | Claude 유료 구독 (Pro, Max, Ultra, Team, Enterprise 중 하나) |
 | 사람 | 인수시험을 해 줄 팀원 1명, 20분 (Block 5). 없으면 약식으로 진행 |
 | (Block 2 기본 경로) | 회사가 플러그인 설치를 허용 — 아니면 공용 폴더 경로로 진행 |
 
 > **플러그인을 설치할 수 없는 환경이어도 완주할 수 있다.** Block 2는 공용 폴더 배포로 진행한다(수동 실행형). 시작할 때 튜터가 한 번 묻는다.
-> **변동 정보:** 플러그인 명령의 이름과 출력, 회사 설정으로 막을 수 있는 범위는 버전에 따라 다르다. 이 자료는 2026-11 공식 문서와 Claude Code 2.1.318 기준이다. 다르면 [공식 문서](https://code.claude.com/docs)에서 현재 이름을 확인한다.
+> **변동 정보:** 플러그인 명령의 이름과 출력, 회사 설정으로 막을 수 있는 범위는 버전에 따라 다르다. 이 자료는 2026-12 공식 문서와 Claude Code 2.1.346 기준이다. 다르면 [공식 문서](https://code.claude.com/docs)에서 현재 이름을 확인한다.
 
 ---
 
@@ -121,7 +121,8 @@ B0      →    B1  →  B2  →  B3      →    B4  →  B5          + 선택 B6
 | `team-kit/ownership.md` | B4 | 운영 책임표 |
 | `team-kit/handover.md`, `acceptance-test.md`, `acceptance-run-log.md` | B5 | 인계 문서, 시험 기록, 시험자의 실행 기록 사본 |
 | `team-kit/ground-rules.md` | B6 | (선택) 그라운드 룰 초안 |
-| `test-run/` | B1·B2·B5 | 받는 사람 역할로 돌려 보는 폴더 |
+| `test-run/` | B1·B2 | 받는 사람 역할로 돌려 보는 폴더 |
+| `acceptance-run/` | B5 | 같은 컴퓨터에서 인수시험을 볼 때 쓰는 폴더 |
 
 ---
 
@@ -169,8 +170,8 @@ claude-workshop-team/
 | `/session-team` 안 됨 | `claude-workshop-team` 폴더를 열었는지 확인. `/` 자동완성에 없으면 폴더를 다시 연다 |
 | 퀴즈가 Phase A에서 나옴 | "STOP PROTOCOL 따라줘"라고 입력 |
 | 튜터가 표를 대신 채워 줌 | "이 블록은 내가 직접 써야 해"라고 입력 |
-| `claude` 명령이 없음 | 데스크톱 앱만 있는 것이다. Block 2는 (나) 공용 폴더 경로로 진행 |
-| `claude plugin validate`에 아이콘·라이선스 안내가 나옴 | 공개 목록용 조건이다. **마지막 줄**이 `✔ Validation passed`면 된다 |
+| `claude` 명령이 없음 | 데스크톱 앱만 있거나 터미널이 설치 위치를 모르는 것이다. 새 터미널에서 `claude --version`을 확인하고, 안 되면 Block 2는 (나) 공용 폴더 경로로 진행 |
+| `claude plugin validate`에 README·LICENSE·아이콘의 `✘`나 경고가 나옴 | 공개 목록용 조건이다. **마지막 줄**이 `✔ Validation passed`면 된다 |
 | `/team-weekly:weekly-actions`가 안 보임 | `skills/` 폴더가 `.claude-plugin/` 안이 아니라 꾸러미 폴더 바로 아래에 있는지 확인 |
 | 결과가 엉뚱한 폴더에 생김 | 스킬은 Claude Code를 **연 폴더**를 기준으로 `inbox/`를 찾는다. 연 폴더를 확인 |
 | 팀 규칙이 안 읽힘 | `CLAUDE.md`가 연 폴더 맨 위(또는 그 위 폴더)에 있는지 확인하고, 새 대화에서 규칙 내용을 물어본다 |

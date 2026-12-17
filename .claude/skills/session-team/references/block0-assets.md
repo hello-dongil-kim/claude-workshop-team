@@ -55,8 +55,9 @@ Lv.3 Block 5의 사례를 다시 본다. 로그인 토큰을 자동으로 갱신
 
 **Step 1: 재료 모으기**
 - 이 폴더에 `team-kit/my-assets/` 폴더를 만든다
+- **복사하기 전에** 파일을 열어 비밀번호·토큰·실제 사람 정보·회사 내부 자료가 있는지 본다. 있으면 그 부분을 지운 사본을 복사한다. 이 폴더가 공유·동기화 중이면 넣는 순간 퍼진다
 - Lv.3를 마쳤다면 그 폴더에서 세 가지를 **복사**해 온다 (원본은 그대로 둔다)
-  - `.claude/skills/weekly-actions/` 폴더 → `team-kit/my-assets/weekly-actions/`
+  - `.claude/skills/weekly-actions/` 폴더 → `team-kit/my-assets/weekly-actions/` (`SKILL.md`와 스킬이 실제로 쓰는 파일만)
   - `logs/run-log.md` → `team-kit/my-assets/run-log.md`
   - `decision-log.md` → `team-kit/my-assets/decision-log.md`
 - Lv.3 산출물이 없으면 `samples/starter/` 안의 같은 이름 세 가지를 복사한다
@@ -67,9 +68,9 @@ Lv.3 Block 5의 사례를 다시 본다. 로그인 토큰을 자동으로 갱신
 - 표를 채운다. 스킬·실행 기록·결정 로그 세 줄은 기본이다. Lv.3에서 만든 다른 것(검사 기준, 전후 비교표, 내 CLAUDE.md의 규칙)도 생각나는 대로 더한다
 - 줄마다 갈래(넘긴다 / 내 것 / 넘기지 않는다)를 고르고, **넘기는 것에는 "받는 사람이 모를 것"을 한 줄** 쓴다
 
-**Step 3: 넘기지 않을 것 확인**
-- `team-kit/my-assets/` 안의 파일을 열어 사람 이름·연락처·비밀번호·토큰·회사 내부 자료가 들어 있지 않은지 본다
-- 있으면 그 부분을 지운 사본으로 바꾸고, 자산 목록의 "넘기기 전에 할 일"에 적는다
+**Step 3: 넘기지 않을 것 다시 확인**
+- `team-kit/my-assets/` 안의 파일을 모두 열어 사람 이름·연락처·비밀번호·토큰·회사 내부 자료가 들어 있지 않은지 본다
+- 지우거나 바꾼 것이 있으면 자산 목록의 "넘기기 전에 할 일"에 적는다
 
 > ✅ **이렇게 되면 성공:** `team-kit/my-assets/`에 스킬 폴더·실행 기록·결정 로그가 있고, `team-kit/asset-list.md`에 자산이 3개 이상 적혀 있으며, 넘기는 자산마다 "받는 사람이 모를 것"이 한 줄씩 있다.
 
