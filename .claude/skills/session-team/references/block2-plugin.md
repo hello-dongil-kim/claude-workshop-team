@@ -85,7 +85,7 @@ claude --plugin-dir ../team-kit/team-weekly
 - `test-run/drafts/weekly-actions.md`와 `test-run/logs/run-log.md`에 `완료` 한 줄이 생겼는지 본다
 
 **Step 4: 팀원 1명이 설치**
-- `team-kit/team-weekly/` 폴더(또는 zip)와 `samples/meeting-notes/`의 메모 3건을 팀원 한 명에게 보낸다. 보내기 전에 꾸러미 안의 파일 목록을 보고 모르는 파일이 없는지 확인한다. **README만 보고** 해 보라고 한다
+- `team-kit/team-weekly/` 폴더(또는 zip)와 `samples/meeting-notes/`의 메모 3건을 회사가 허용한 방법으로 팀원 한 명에게 보낸다(허용된 방법이 없으면 보내지 않고 (다)로 간다). 보내기 전에 꾸러미 안의 파일 목록을 보고 모르는 파일이 없는지 확인한다. **README만 보고** 해 보라고 한다
 - Step 3의 `../team-kit/team-weekly`는 내 폴더 배치다. 팀원은 자기가 꾸러미를 둔 곳을 적는다. 경로에 빈칸이 있으면 따옴표로 감싼다. `--plugin-dir`은 그 대화에만 불러온다. 매번 쓰려면 꾸러미 안의 `skills/weekly-actions/` 폴더를 자기 `~/.claude/skills/` 아래에 복사한다(이때 명령은 `/weekly-actions`다. 회사 설정으로 막혀 있을 수 있다)
 - 팀원이 막힌 곳을 듣고 **README를 고친다.** 말로 풀어 주고 끝내지 않는다
 - 팀원 폴더의 `logs/run-log.md` 마지막 줄을 받아 `team-kit/teammate-run.md`에 붙여 둔다
