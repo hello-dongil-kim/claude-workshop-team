@@ -96,7 +96,7 @@ claude --plugin-dir ../team-kit/team-weekly
 - `team-kit/team-weekly/` 폴더를 만들고 `team-kit/my-assets/weekly-actions/`를 그 안에 복사한다. README를 (가) Step 1처럼 쓰되, 설치 방법은 "이 `weekly-actions/` 폴더를 자기 작업 폴더의 `.claude/skills/` 아래에 복사한다"로 적는다
 - `test-run/.claude/skills/`와 `test-run/inbox/` 폴더를 만든다. 앞쪽에 `weekly-actions/` 폴더를 복사하고 뒤쪽에 메모 3건을 넣는다
 - Claude Code에서 `test-run/`을 새로 열고 `/weekly-actions`를 실행해 `완료` 기록을 확인한다
-- 회사가 허용한 공용 폴더(없으면 회사가 허용한 다른 전달 방법)에 `team-weekly/`와 메모 3건을 올리고 팀원 한 명이 README만 보고 따라 하게 한다. 팀원의 기록 마지막 줄을 `team-kit/teammate-run.md`에 붙여 둔다. 팀원이 지금 없으면 (가)처럼 미완이라고 적는다
+- 회사가 허용한 공용 폴더(없으면 회사가 허용한 다른 전달 방법. 허용된 방법이 하나도 없으면 (다)로 간다)에 `team-weekly/`와 메모 3건을 올리고 팀원 한 명이 README만 보고 따라 하게 한다. 팀원의 기록 마지막 줄을 `team-kit/teammate-run.md`에 붙여 둔다. 팀원이 지금 없으면 (가)처럼 미완이라고 적는다
 - **(다) 배포 보류 — 스킬 복사까지 막힌 회사:** 꾸러미를 만들지 않고 팀원에게도 보내지 않는다. `test-run/.claude/skills/`에 `team-kit/my-assets/weekly-actions/`를, `test-run/inbox/`에 메모 3건을 넣고 `test-run/`을 새로 열어 `/weekly-actions`의 `완료` 기록을 확인한 뒤 `progress.md`에 `B2: 배포 보류`라고 적는다
 
 > ✅ **이렇게 되면 성공:** `team-kit/team-weekly/`에 꾸러미와 **내가 쓴 README**가 있다. `test-run/logs/run-log.md`에 받는 사람 자리에서 **이 꾸러미로** 돌린 `완료` 한 줄이 있다. 팀원 1명이 README만 보고 실행한 기록 한 줄이 `team-kit/teammate-run.md`에 있거나, 못 했다면 `progress.md`에 미완이라고 적혀 있다. (다) 경로라면 `test-run/logs/run-log.md`의 `완료` 한 줄과 `B2: 배포 보류`로 충분하다.
