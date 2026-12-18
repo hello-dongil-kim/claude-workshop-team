@@ -9,7 +9,7 @@
 > - 그래서 먼저 고른다. 가진 것을 다 넘기지 않는다. 넘길 것, 내 것으로 둘 것, 넘기면 안 되는 것.
 > - 넘길 것마다 "받는 사람이 무엇을 모를까"를 한 줄 적는다. 그 줄이 뒤 블록의 재료다.
 
-> **전제:** Lv.3 완료 (스킬 `weekly-actions`, `logs/run-log.md`, `decision-log.md`). 없으면 `samples/starter/`의 시작 자산을 쓴다.
+> **전제:** Lv.3 완료 (스킬 `weekly-actions`, `logs/run-log.md`, `decision-log.md`). 없으면 `samples/starter/`의 시작 자산을 쓴다. Lv.3 마무리 과제로 만든 내 자동화가 있어도 이 세션은 연습 자동화로 진행한다. 내 자동화의 파일·경로·업무 내용은 이 폴더와 자산 목록에 가져오지 않는다.
 
 ### 같은 파일, 다른 상태
 
@@ -56,7 +56,7 @@ Lv.3 Block 5의 사례를 다시 본다. 로그인 토큰을 자동으로 갱신
 **Step 1: 재료 모으기**
 - 이 폴더에 `team-kit/my-assets/` 폴더를 만든다
 - **복사하기 전에** 파일을 열어 비밀번호·토큰·실제 사람 정보·회사 내부 자료가 있는지 본다. 있으면 그 부분을 지운 사본을 복사한다. 이 폴더가 공유·동기화 중이면 넣는 순간 퍼진다
-- Lv.3를 마쳤다면 그 폴더에서 세 가지를 **복사**해 온다 (원본은 그대로 둔다)
+- Lv.3를 마쳤다면 Lv.3 **연습 폴더**(워크샵 폴더)에서 세 가지를 **복사**해 온다 (원본은 그대로 둔다. 마무리 과제의 내 업무 폴더가 아니다)
   - `.claude/skills/weekly-actions/` 폴더 → `team-kit/my-assets/weekly-actions/` (`SKILL.md`와 스킬이 실제로 쓰는 파일만)
   - `logs/run-log.md` → `team-kit/my-assets/run-log.md`
   - `decision-log.md` → `team-kit/my-assets/decision-log.md`
